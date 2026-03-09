@@ -38,6 +38,7 @@ For large historical datasets, the bot automatically converts CSV files to Parqu
 - No need to load entire CSVs into memory
 - Orders-of-magnitude faster queries for large datasets
 - Seamless integration: just place your CSVs in the `data/` directory
+- 0xed5422b9b19ec0e8d0732fe831574f8baf4e0806
 
 ## Trading Strategy
 
